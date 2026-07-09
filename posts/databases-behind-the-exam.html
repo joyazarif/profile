@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The database behind a national exam — Mohammad Zarif Joya</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="../index.html" class="brand"><span class="brand-mark">MZ</span> Mohammad Zarif Joya</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#journey">Journey</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="post-hero">
+  <div class="container">
+    <a href="../blog.html" class="back-link">← Back to all posts</a>
+    <p class="eyebrow" style="margin-top:20px">Engineering · 6 min read</p>
+    <h1>The database behind a national exam</h1>
+  </div>
+</section>
+
+<article class="post-body">
+  <p>Before I taught, I built. From 2019 to 2020, I worked as a database developer for Afghanistan's National Examination Authority, maintaining the relational systems behind exams taken at national scale. It's the kind of infrastructure work that's invisible when it goes right and very visible when it doesn't.</p>
+
+  <h2>Integrity first, features second</h2>
+  <p>When the data behind your system determines whether a student's result is recorded correctly, every schema decision carries weight beyond the immediate feature request. Most of my day-to-day work was less about writing new queries and more about protecting the ones already in production: checking constraints, auditing for duplication, making sure an optimization for speed never came at the cost of correctness.</p>
+
+  <h2>Optimization is a negotiation</h2>
+  <p>Query optimization on an exam-scale database taught me that performance work is rarely a pure win. Indexing speeds up reads and slows down writes. Denormalizing for reporting makes analytics faster and integrity harder to guarantee. Every change was a negotiation between the person requesting the report and the person who'd have to explain a data inconsistency months later. I got good at asking which trade-off the system could actually afford.</p>
+
+  <blockquote>A national exam database doesn't get a second chance to be right. That constraint shaped how I've approached every system since.</blockquote>
+
+  <h2>Why it still matters to my work today</h2>
+  <p>That discipline — integrity before convenience — is the same lens I now bring to machine learning work: a model is only as trustworthy as the pipeline and the data behind it. It's also why, in my current M.Sc. studies, I keep gravitating back toward the intersection of data engineering and applied ML rather than treating them as separate fields.</p>
+</article>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Mohammad Zarif Joya</h4>
+        <p style="max-width:36ch; font-size:.92rem;">Computer scientist, educator, and M.Sc. student in Applied Computer Science, writing about machine learning, teaching, and building a life in a new language.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:joyazarif1@gmail.com">joyazarif1@gmail.com</a></li>
+          <li><a href="tel:+4917683342004">+49 176 83342004</a></li>
+          <li>Kleinwallstadt, Germany</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#journey">Journey</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Mohammad Zarif Joya</span>
+      <span>Built with HTML, CSS &amp; a schema-shaped sense of humor.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
