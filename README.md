@@ -1,12 +1,11 @@
-# Mohammad Zarif Joya — Personal Site & Blog
+# Mohammad Zarif Joya — Personal Site
 
-A static, host-ready personal website and blog built from scratch — no build step, no dependencies, no framework. Just HTML, CSS, and a small amount of vanilla JS.
+A static, host-ready personal website built from scratch — no build step, no dependencies, no framework. Just HTML, CSS, and a small amount of vanilla JS.
 
 ## What's inside
 
 ```
-index.html                  Home page (hero, about, dual career/language timeline, skills, blog preview, contact)
-blog.html                   Full blog index
+index.html                  Home page (hero, about, dual career/language timeline, skills, writing, contact)
 posts/
   kabul-to-kleinwallstadt.html
   teaching-to-terminal.html
@@ -21,10 +20,10 @@ assets/favicon.svg          Monogram favicon
 
 - **Text**: open any `.html` file in a text editor and edit directly — there's no templating engine, so what you see is what renders.
 - **Colors & fonts**: all design tokens live at the top of `css/styles.css` under `:root`. Change a hex value there and it updates everywhere.
-- **Adding a blog post**:
+- **Adding a writing page**:
   1. Duplicate `posts/learning-german-as-a-programmer.html` as a starting template.
   2. Update the `<title>`, the `eyebrow` (category · read time), the `<h1>`, and the body copy inside `<article class="post-body">`.
-  3. Add a matching card to `blog.html` and to the "From the blog" section in `index.html`, linking to your new file.
+  3. Add a matching card to the "Writing" section in `index.html`, linking to your new file.
 - **Photo**: the current design uses a text-based "ID card" instead of a photo. To add your photo, insert an `<img>` tag inside `.id-card` in `index.html` and add an `img { border-radius: 8px; margin-bottom: 14px; }` rule if you'd like it rounded.
 
 ## Running locally
